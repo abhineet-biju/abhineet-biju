@@ -25,6 +25,7 @@ I build **developer tools and on-chain applications** with Solana and Rust.
 - [Stealth Keygen](https://github.com/abhineet-biju/stealth-keygen): A Rust library for stealth payment key generation, recipient key recovery, and scalar-based Ed25519 signing, built as groundwork for a confidential payout system on Solana.
 - [Custom Doubly Linked List](https://github.com/abhineet-biju/custom-doubly-linked-list-rust): A custom doubly linked list implementation in Rust.
 - [Custom Hash Map](https://github.com/abhineet-biju/custom-hashmap-rust): A custom hash map implementation in Rust.
+- [Custom FreeList Allocator](https://github.com/abhineet-biju/custom-freelist-allocator): A custom freelist allocator in Rust.
 - [Rust Memory Visualizer](https://github.com/abhineet-biju/rust-memory-visualizer): Explore inferred Rust memory layouts, allocation timelines, and compiler-generated assembly. [Demo](https://abhineetbiju.com/rustviz)
   
 ---
